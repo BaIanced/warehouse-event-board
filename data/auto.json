@@ -1,60 +1,60 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "count": 29
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "count": 11
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "count": 13
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
    "ok": true,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-07",
-   "count": 31
+   "last_ok": "2026-12-08",
+   "count": 34
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "count": 7
   }
  },
@@ -727,6 +727,17 @@
    },
    {
     "cat": "shows",
+    "title": "TVBOO",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "8:00 PM",
+    "venue": "Treefort Music Hall (722 W Broad St)",
+    "impact": "low",
+    "src": "https://treefortmusichall.com/shows/tvboo-2026",
+    "note": "Time shown is doors"
+   },
+   {
+    "cat": "shows",
     "title": "Kawaii Rave",
     "start": "2027-01-09",
     "end": "2027-01-09",
@@ -767,6 +778,17 @@
     "venue": "Treefort Music Hall (722 W Broad St)",
     "impact": "low",
     "src": "https://treefortmusichall.com/shows/hol-2027",
+    "note": "Time shown is doors"
+   },
+   {
+    "cat": "shows",
+    "title": "Boise Pride Elm Awards",
+    "start": "2027-02-06",
+    "end": "2027-02-06",
+    "time": "6:00 PM",
+    "venue": "Treefort Music Hall (722 W Broad St)",
+    "impact": "low",
+    "src": "https://treefortmusichall.com/shows/boise-pride-elm-awards",
     "note": "Time shown is doors"
    },
    {
@@ -899,6 +921,17 @@
     "venue": "Treefort Music Hall (722 W Broad St)",
     "impact": "low",
     "src": "https://treefortmusichall.com/shows/power-trip",
+    "note": "Time shown is doors"
+   },
+   {
+    "cat": "shows",
+    "title": "The Longest Johns",
+    "start": "2027-04-27",
+    "end": "2027-04-27",
+    "time": "7:00 PM",
+    "venue": "Treefort Music Hall (722 W Broad St)",
+    "impact": "low",
+    "src": "https://treefortmusichall.com/shows/the-longest-johns",
     "note": "Time shown is doors"
    },
    {
