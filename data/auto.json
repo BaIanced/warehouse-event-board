@@ -1,76 +1,65 @@
 {
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-06",
-   "count": 30
+   "last_ok": "2026-12-07",
+   "count": 29
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-06",
+   "last_ok": "2026-12-07",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-06",
+   "last_ok": "2026-12-07",
    "count": 11
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-06",
+   "last_ok": "2026-12-07",
    "count": 13
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
    "ok": true,
-   "last_ok": "2026-12-06",
+   "last_ok": "2026-12-07",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-06",
-   "count": 32
+   "last_ok": "2026-12-07",
+   "count": 31
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-06",
+   "last_ok": "2026-12-07",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-06",
+   "last_ok": "2026-12-07",
    "count": 7
   }
  },
  "events": {
   "ica": [
-   {
-    "cat": "hockey",
-    "title": "Steelheads vs Rapid City Rush",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "4:10 PM",
-    "venue": "Idaho Central Arena (next door)",
-    "impact": "high",
-    "src": "https://idahocentralarena.com/events/idaho-steelheads-vs-rapid-city-rush-7/",
-    "doors": "3:15 PM"
-   },
    {
     "cat": "hockey",
     "title": "Steelheads vs Tulsa Oilers",
@@ -637,17 +626,6 @@
   ],
   "boisecentre": [],
   "tmh": [
-   {
-    "cat": "shows",
-    "title": "Suicide Silence",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "time": "6:00 PM",
-    "venue": "Treefort Music Hall (722 W Broad St)",
-    "impact": "low",
-    "src": "https://treefortmusichall.com/shows/suicide-silence",
-    "note": "Time shown is doors"
-   },
    {
     "cat": "shows",
     "title": "Girl Winter Film Tour",
