@@ -1,60 +1,60 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 28
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 11
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 13
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 34
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-09",
+   "last_ok": "2026-12-10",
    "count": 8
   }
  },
@@ -617,17 +617,6 @@
   "tmh": [
    {
     "cat": "shows",
-    "title": "Girl Winter Film Tour",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "time": "6:00 PM",
-    "venue": "Treefort Music Hall (722 W Broad St)",
-    "impact": "low",
-    "src": "https://treefortmusichall.com/shows/girl-winter-film-tour",
-    "note": "Time shown is doors"
-   },
-   {
-    "cat": "shows",
     "title": "KNOW GOOD",
     "start": "2026-12-12",
     "end": "2026-12-12",
@@ -734,6 +723,17 @@
     "venue": "Treefort Music Hall (722 W Broad St)",
     "impact": "low",
     "src": "https://treefortmusichall.com/shows/kawaii-rave",
+    "note": "Time shown is doors"
+   },
+   {
+    "cat": "shows",
+    "title": "BLADE RAVE",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "time": "8:00 PM",
+    "venue": "Treefort Music Hall (722 W Broad St)",
+    "impact": "low",
+    "src": "https://treefortmusichall.com/shows/blade-rave-2027",
     "note": "Time shown is doors"
    },
    {
@@ -993,16 +993,6 @@
   "knit": [
    {
     "cat": "shows",
-    "title": "Andy Grammer \u2013 Greater Than Pt. II: A One Man Show",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "time": "8:00 PM",
-    "venue": "Knitting Factory (416 S 9th St)",
-    "impact": "low",
-    "src": "https://bo.knittingfactory.com/tm-event/andy-grammer-greater-than-pt-ii-a-one-man-show/"
-   },
-   {
-    "cat": "shows",
     "title": "Missio , Ryan Oakes, WRUNG",
     "start": "2026-12-15",
     "end": "2026-12-15",
@@ -1110,6 +1100,16 @@
     "venue": "Knitting Factory (416 S 9th St)",
     "impact": "low",
     "src": "https://bo.knittingfactory.com/tm-event/not-high-risk-tour/"
+   },
+   {
+    "cat": "shows",
+    "title": "Aaron Golay & The Original Sin",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "time": "8:00 PM",
+    "venue": "Knitting Factory (416 S 9th St)",
+    "impact": "low",
+    "src": "https://bo.knittingfactory.com/tm-event/aaron-golay-the-original-sin/"
    }
   ]
  }
