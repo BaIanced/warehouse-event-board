@@ -1,76 +1,65 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-10",
-   "count": 28
+   "last_ok": "2026-12-11",
+   "count": 27
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "count": 11
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "count": 13
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
    "ok": true,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "count": 34
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "count": 8
   }
  },
  "events": {
   "ica": [
-   {
-    "cat": "hockey",
-    "title": "Steelheads vs Tulsa Oilers",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "7:10 PM",
-    "venue": "Idaho Central Arena (next door)",
-    "impact": "high",
-    "src": "https://idahocentralarena.com/events/idaho-steelheads-vs-tulsa-oilers-4/",
-    "doors": "6:15 PM"
-   },
    {
     "cat": "hockey",
     "title": "Steelheads vs Tulsa Oilers",
@@ -1053,6 +1042,16 @@
    },
    {
     "cat": "shows",
+    "title": "Withstand The Sands Album Release Party",
+    "start": "2027-01-09",
+    "end": "2027-01-09",
+    "time": "7:30 PM",
+    "venue": "Knitting Factory (416 S 9th St)",
+    "impact": "low",
+    "src": "https://bo.knittingfactory.com/tm-event/withstand-the-sands-album-release-party/"
+   },
+   {
+    "cat": "shows",
     "title": "Hell\u2019s Belles",
     "start": "2027-01-15",
     "end": "2027-01-15",
@@ -1100,16 +1099,6 @@
     "venue": "Knitting Factory (416 S 9th St)",
     "impact": "low",
     "src": "https://bo.knittingfactory.com/tm-event/not-high-risk-tour/"
-   },
-   {
-    "cat": "shows",
-    "title": "Aaron Golay & The Original Sin",
-    "start": "2027-01-28",
-    "end": "2027-01-28",
-    "time": "8:00 PM",
-    "venue": "Knitting Factory (416 S 9th St)",
-    "impact": "low",
-    "src": "https://bo.knittingfactory.com/tm-event/aaron-golay-the-original-sin/"
    }
   ]
  }
