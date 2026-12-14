@@ -1,60 +1,61 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "count": 26
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-12",
-   "count": 11
+   "last_ok": "2026-12-13",
+   "count": 10
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "count": 12
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-12",
+   "error": "URLError: <urlopen error timed out>",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-12",
-   "count": 34
+   "last_ok": "2026-12-13",
+   "count": 32
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-12",
+   "last_ok": "2026-12-13",
    "count": 8
   }
  },
@@ -350,16 +351,6 @@
   "mbb": [
    {
     "cat": "mbb",
-    "title": "Broncos men's hoops vs Texas A&M - Corpus Christi",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "12:30 PM",
-    "venue": "ExtraMile Arena (campus)",
-    "impact": "low",
-    "src": "https://broncosports.com/sports/mens-basketball/schedule"
-   },
-   {
-    "cat": "mbb",
     "title": "Broncos men's hoops vs Utah Valley",
     "start": "2026-12-16",
     "end": "2026-12-16",
@@ -583,28 +574,6 @@
   ],
   "boisecentre": [],
   "tmh": [
-   {
-    "cat": "shows",
-    "title": "KNOW GOOD",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "7:30 PM",
-    "venue": "Treefort Music Hall (722 W Broad St)",
-    "impact": "low",
-    "src": "https://treefortmusichall.com/shows/know-good",
-    "note": "Time shown is doors"
-   },
-   {
-    "cat": "shows",
-    "title": "Pop-Up Box Office",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "12:00 PM",
-    "venue": "Treefort Music Hall (722 W Broad St)",
-    "impact": "low",
-    "src": "https://treefortmusichall.com/shows/pop-up-box-office-6",
-    "note": "Time shown is doors"
-   },
    {
     "cat": "shows",
     "title": "Treefort For Good Bingo Fundraiser",
