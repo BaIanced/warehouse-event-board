@@ -1,60 +1,60 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "count": 26
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "count": 9
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "count": 11
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
    "ok": true,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-19",
-   "count": 30
+   "last_ok": "2026-12-20",
+   "count": 29
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-20",
    "count": 7
   }
  },
@@ -554,17 +554,6 @@
   "tmh": [
    {
     "cat": "shows",
-    "title": "Deorro",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "time": "7:30 PM",
-    "venue": "Treefort Music Hall (722 W Broad St)",
-    "impact": "low",
-    "src": "https://treefortmusichall.com/shows/deorro-2026",
-    "note": "Time shown is doors"
-   },
-   {
-    "cat": "shows",
     "title": "Afrosonics",
     "start": "2026-12-26",
     "end": "2026-12-26",
@@ -886,16 +875,6 @@
   "knit": [
    {
     "cat": "shows",
-    "title": "Emo Nite",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "time": "9:00 PM",
-    "venue": "Knitting Factory (416 S 9th St)",
-    "impact": "low",
-    "src": "https://bo.knittingfactory.com/tm-event/emo-nite/"
-   },
-   {
-    "cat": "shows",
     "title": "Rewind: 2000s NYE Rave",
     "start": "2026-12-31",
     "end": "2026-12-31",
@@ -1003,6 +982,16 @@
     "venue": "Knitting Factory (416 S 9th St)",
     "impact": "low",
     "src": "https://bo.knittingfactory.com/tm-event/jason-cheny/"
+   },
+   {
+    "cat": "shows",
+    "title": "Rare Americans, NAETHAN APOLLO",
+    "start": "2027-02-05",
+    "end": "2027-02-05",
+    "time": "8:00 PM",
+    "venue": "Knitting Factory (416 S 9th St)",
+    "impact": "low",
+    "src": "https://bo.knittingfactory.com/tm-event/rare-americans-naethan-apollo/"
    }
   ]
  }
