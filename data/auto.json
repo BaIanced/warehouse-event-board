@@ -1,60 +1,61 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "count": 26
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "count": 9
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-20",
-   "count": 11
+   "last_ok": "2026-12-21",
+   "count": 10
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-20",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "count": 29
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "count": 7
   }
  },
@@ -439,16 +440,6 @@
    }
   ],
   "wbb": [
-   {
-    "cat": "wbb",
-    "title": "Broncos women's hoops vs UC Riverside",
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "time": "2:00 PM",
-    "venue": "ExtraMile Arena (campus)",
-    "impact": "low",
-    "src": "https://broncosports.com/sports/womens-basketball/schedule"
-   },
    {
     "cat": "wbb",
     "title": "Broncos women's hoops vs Saint Mary's",
