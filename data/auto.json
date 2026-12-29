@@ -1,60 +1,61 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "sources": {
   "ica": {
    "label": "Idaho Central Arena",
    "url": "https://idahocentralarena.com/events/",
    "ok": true,
-   "last_ok": "2026-12-28",
-   "count": 26
+   "last_ok": "2026-12-29",
+   "count": 30
   },
   "fb": {
    "label": "Bronco football",
    "url": "https://broncosports.com/sports/football/schedule",
    "ok": true,
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "count": 0
   },
   "mbb": {
    "label": "Bronco men's basketball",
    "url": "https://broncosports.com/sports/mens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "count": 9
   },
   "wbb": {
    "label": "Bronco women's basketball",
    "url": "https://broncosports.com/sports/womens-basketball/schedule",
    "ok": true,
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "count": 9
   },
   "boisecentre": {
    "label": "Boise Centre",
    "url": "https://www.boisecentre.com/attend/events/",
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-28",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "count": 0
   },
   "tmh": {
    "label": "Treefort Music Hall",
    "url": "https://treefortmusichall.com/shows/",
    "ok": true,
-   "last_ok": "2026-12-28",
-   "count": 30
+   "last_ok": "2026-12-29",
+   "count": 31
   },
   "knit": {
    "label": "Knitting Factory",
    "url": "https://bo.knittingfactory.com/",
    "ok": true,
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "count": 12
   },
   "weather": {
    "label": "Weather forecast",
    "url": "https://api.weather.gov/gridpoints/BOI/133,86/forecast",
    "ok": true,
-   "last_ok": "2026-12-28",
+   "last_ok": "2026-12-29",
    "count": 7
   }
  },
@@ -92,6 +93,50 @@
     "impact": "high",
     "src": "https://idahocentralarena.com/events/idaho-steelheads-vs-new-mexico-goatheads-3/",
     "doors": "6:15 PM"
+   },
+   {
+    "cat": "music",
+    "title": "City of Trees Gymnastics Day 1",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "time": "5:30 PM",
+    "venue": "Idaho Central Arena (next door)",
+    "impact": "high",
+    "src": "https://idahocentralarena.com/events/city-of-trees-gymnastics-day-1/",
+    "doors": "5:10 PM"
+   },
+   {
+    "cat": "music",
+    "title": "City of Trees Gymnastics Day 2",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "time": "8:00 AM",
+    "venue": "Idaho Central Arena (next door)",
+    "impact": "high",
+    "src": "https://idahocentralarena.com/events/city-of-trees-gymnastics-day-2/",
+    "doors": "7:40 AM"
+   },
+   {
+    "cat": "music",
+    "title": "City of Trees Gymnastics Day 3",
+    "start": "2027-01-16",
+    "end": "2027-01-16",
+    "time": "8:00 AM",
+    "venue": "Idaho Central Arena (next door)",
+    "impact": "high",
+    "src": "https://idahocentralarena.com/events/city-of-trees-gymnastics-day-3-2/",
+    "doors": "7:40 AM"
+   },
+   {
+    "cat": "music",
+    "title": "City of Trees Gymnastics Day 4",
+    "start": "2027-01-17",
+    "end": "2027-01-17",
+    "time": "8:00 AM",
+    "venue": "Idaho Central Arena (next door)",
+    "impact": "high",
+    "src": "https://idahocentralarena.com/events/city-of-trees-gymnastics-day-4/",
+    "doors": "7:40 AM"
    },
    {
     "cat": "hockey",
@@ -721,6 +766,17 @@
    },
    {
     "cat": "shows",
+    "title": "Treefort Music Fest 2027",
+    "start": "2027-03-31",
+    "end": "2027-03-31",
+    "time": "12:00 PM",
+    "venue": "Treefort Music Hall (722 W Broad St)",
+    "impact": "low",
+    "src": "https://treefortmusichall.com/shows/treefort-music-fest-2027",
+    "note": "Time shown is doors"
+   },
+   {
+    "cat": "shows",
     "title": "moe.",
     "start": "2027-04-07",
     "end": "2027-04-07",
@@ -896,6 +952,16 @@
    },
    {
     "cat": "shows",
+    "title": "MUSIC BINGO NIGHT",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "time": "7:00 PM",
+    "venue": "Knitting Factory (416 S 9th St)",
+    "impact": "low",
+    "src": "https://bo.knittingfactory.com/tm-event/music-bingo-night/"
+   },
+   {
+    "cat": "shows",
     "title": "Hell\u2019s Belles",
     "start": "2027-01-15",
     "end": "2027-01-15",
@@ -973,16 +1039,6 @@
     "venue": "Knitting Factory (416 S 9th St)",
     "impact": "low",
     "src": "https://bo.knittingfactory.com/tm-event/jason-cheny/"
-   },
-   {
-    "cat": "shows",
-    "title": "Rare Americans, NAETHAN APOLLO",
-    "start": "2027-02-05",
-    "end": "2027-02-05",
-    "time": "8:00 PM",
-    "venue": "Knitting Factory (416 S 9th St)",
-    "impact": "low",
-    "src": "https://bo.knittingfactory.com/tm-event/rare-americans-naethan-apollo/"
    }
   ]
  }
